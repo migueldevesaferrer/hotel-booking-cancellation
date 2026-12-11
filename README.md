@@ -4,6 +4,8 @@ Proyecto de machine learning para estimar, en el momento de crear o confirmar un
 
 > Estado de los resultados: las métricas de este README proceden de la ejecución completa guardada en el notebook. El umbral operativo se selecciona en validación interna con una hipótesis de coste `FN = 3 × FP`.
 
+> **Proyecto relacionado y alcance.** Este repositorio es la fase predictiva. Utiliza la misma fuente, *Hotel Booking Demand*, que [hotel-booking-analysis](https://github.com/migueldevesaferrer/hotel-booking-analysis), en su versión de 32 columnas y sin las columnas sintéticas presentes en la variante usada en aquel proyecto. Aquí el foco es estimar la probabilidad de cancelación con Machine Learning, control de *data leakage*, validación temporal e interpretabilidad SHAP; el repositorio enlazado recoge la fase exploratoria inicial (EDA, limpieza y construcción de variables).
+
 ## 1. Dataset
 
 El proyecto utiliza **Hotel Booking Demand**, publicado por Antonio, Almeida y Nunes (2019). El archivo de trabajo local se denomina `reservas_hoteleras.csv` y contiene reservas de hoteles urbanos y vacacionales.
